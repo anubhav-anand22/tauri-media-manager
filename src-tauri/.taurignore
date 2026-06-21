@@ -1,0 +1,4 @@
+media.db
+media.db-journal
+media.db-wal
+media.db-shm
